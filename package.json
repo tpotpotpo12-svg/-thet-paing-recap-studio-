@@ -1,0 +1,27 @@
+{
+  "name": "thet-paing-recap-studio",
+  "version": "1.0.0",
+  "description": "Thet Paing Recap Studio - Gemini-powered movie recap workspace",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "start": "node server.cjs",
+    "desktop": "electron .",
+    "desktop:build": "electron-builder --win nsis",
+    "pack": "electron-builder --dir"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "electron": "^34.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.thetpaing.recapstudio",
+    "productName": "Thet Paing Recap Studio",
+    "files": ["public/**/*", "server.cjs", "desktop/**/*", "package.json", "node_modules/**/*"],
+    "win": { "target": "nsis" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
+  }
+}
