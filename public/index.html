@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="my">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<title>Thet Paing Recap Studio</title>
+<style>
+:root{--bg:#080d18;--panel:#111b2d;--panel2:#17243a;--line:#263752;--text:#eef4ff;--muted:#93a2bb;--cyan:#20c8e8;--purple:#9b70ff;--green:#39d6a4;--red:#ff7185}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#14243e 0,transparent 38%),var(--bg);color:var(--text);font:14px Inter,system-ui,"Noto Sans Myanmar",sans-serif}
+button,select,textarea,input{font:inherit}button{cursor:pointer}.layout{display:grid;grid-template-columns:245px minmax(0,1fr);min-height:100vh}.side{background:#0b1322;border-right:1px solid var(--line);padding:22px 15px;position:sticky;top:0;height:100vh}.brand{display:flex;align-items:center;gap:12px;padding:4px 8px 25px}.mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--cyan),var(--purple));display:grid;place-items:center;font-size:21px;color:#07101e;font-weight:900}.brand b{display:block;font-size:15px}.brand small{color:var(--cyan);font-size:10px;letter-spacing:1px}.navlabel{color:#65758f;font-size:10px;font-weight:800;letter-spacing:1.5px;padding:16px 10px 8px}.nav{width:100%;border:1px solid transparent;background:transparent;color:#aebbd0;padding:12px;border-radius:11px;text-align:left;margin:3px 0}.nav.active,.nav:hover{background:#15243a;border-color:#25415e;color:white}.nav span{display:inline-block;width:27px;color:var(--cyan)}.sidefoot{position:absolute;bottom:20px;left:18px;right:18px;color:#75849d;font-size:11px;line-height:1.7}.main{padding:27px clamp(16px,3vw,42px) 50px;max-width:1500px;width:100%;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:27px}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:1.5px;font-weight:800}.top h1{font-size:25px;margin:5px 0}.top p{margin:0;color:var(--muted)}.status{border:1px solid var(--line);background:#101a2a;padding:10px 13px;border-radius:30px;color:var(--muted);font-size:11px;white-space:nowrap}.dot{display:inline-block;width:7px;height:7px;background:var(--red);border-radius:50%;margin-right:7px}.dot.ok{background:var(--green)}.hero{border:1px solid #294564;background:linear-gradient(115deg,#142a43,#202044 72%,#14253b);border-radius:19px;padding:23px 25px;margin-bottom:22px;display:flex;justify-content:space-between;align-items:center;gap:15px}.hero h2{margin:0 0 7px;font-size:19px}.hero p{margin:0;color:#b5c4d9;line-height:1.6}.heroicon{font-size:42px;color:var(--cyan)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.card{background:linear-gradient(160deg,#121e31,#101827);border:1px solid var(--line);border-radius:17px;padding:20px;min-width:0}.card.full{grid-column:1/-1}.cardhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:15px}.card h3{font-size:15px;margin:0}.muted{color:var(--muted)}.tag{font-size:10px;color:var(--cyan);border:1px solid #24526b;padding:5px 8px;border-radius:20px}.fieldlabel{display:block;color:#b8c5d8;font-size:12px;margin:12px 0 7px}textarea,select,input[type=text]{width:100%;background:#0a1322;border:1px solid #2b3d59;border-radius:11px;padding:12px;color:var(--text);outline:none}textarea{resize:vertical;min-height:190px;line-height:1.7}textarea:focus,select:focus{border-color:var(--cyan)}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.btn{border:1px solid #31516c;background:#14243a;color:#dceaff;border-radius:10px;padding:11px 15px}.btn.primary{background:linear-gradient(100deg,#16bcd6,#8270fa);border:0;color:#061321;font-weight:800}.btn:disabled{opacity:.55;cursor:wait}.btn.ghost{background:transparent}.btn.small{padding:8px 11px;font-size:11px}.hint{font-size:11px;color:#7f90aa;line-height:1.6;margin-top:11px}.result{min-height:190px;background:#0a1322}.result:empty:before{content:"ဘာသာပြန်ရလဒ် ဒီနေရာမှာ ပေါ်လာပါမယ်…";color:#65758e}.filebox{border:1px dashed #3b5877;border-radius:13px;padding:22px;text-align:center;background:#0c1728}.filebox input{max-width:100%;margin-top:12px;color:var(--muted)}video{width:100%;max-height:280px;background:#03060b;border-radius:12px;margin-top:13px;display:none}.notice{font-size:11px;color:#e5bd75;background:#352a18;border:1px solid #6a5127;border-radius:10px;padding:11px;line-height:1.6}.statusline{font-size:12px;min-height:20px;margin-top:10px;color:var(--green)}.tabrow{display:flex;gap:8px;flex-wrap:wrap}.tab{padding:8px 12px;border-radius:20px;border:1px solid var(--line);color:var(--muted);background:transparent}.tab.active{color:var(--cyan);border-color:#27728a;background:#10283a}.hidden{display:none!important}.footer{text-align:center;color:#596a83;font-size:10px;padding:25px}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.side{height:auto;position:relative;padding:12px;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:3px 7px 10px}.navlabel,.sidefoot{display:none}.navwrap{display:flex;overflow:auto;gap:5px}.nav{white-space:nowrap;width:auto;padding:9px 11px}.main{padding-top:18px}.grid{grid-template-columns:1fr}.card.full{grid-column:auto}.hero{padding:18px}.heroicon{display:none}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="side">
+  <div class="brand"><div class="mark">▶</div><div><b>Thet Paing Recap</b><small>STUDIO · GEMINI AI</small></div></div>
+  <div class="navlabel">WORKSPACE</div>
+  <div class="navwrap">
+    <button class="nav active" data-view="translate"><span>✦</span> Recap Translator</button>
+    <button class="nav" data-view="video"><span>▣</span> Video Workspace</button>
+    <button class="nav" data-view="saved"><span>◷</span> Saved Drafts</button>
+  </div>
+  <div class="sidefoot">THEt PAING RECAP STUDIO<br>Version 1.0 · Powered by Gemini<br>API key stays on your server.</div>
+</aside>
+<main class="main">
+<header class="top"><div><div class="eyebrow">AI MOVIE RECAP WORKSPACE</div><h1 id="pageTitle">Recap Translator</h1><p>အင်္ဂလိပ်ဇာတ်ညွှန်းကို မြန်မာအသံသွင်းဟန်ဖြင့် ဘာသာပြန်ပါ။</p></div><div class="status"><i class="dot" id="apiDot"></i><span id="apiStatus">Gemini စစ်ဆေးနေသည်…</span></div></header>
+<section class="hero"><div><h2>Tell the story. Make it cinematic.</h2><p>Movie recap, character dialogue နဲ့ subtitle စာသားတွေကို<br>Gemini AI ဖြင့် မြန်မာဘာသာပြန်နိုင်ပါတယ်။</p></div><div class="heroicon">✧</div></section>
+
+<section id="translateView" class="grid">
+ <article class="card">
+  <div class="cardhead"><h3>မူရင်းဇာတ်ညွှန်း</h3><span class="tag">SOURCE TEXT</span></div>
+  <label class="fieldlabel" for="sourceText">English Script / Subtitle</label>
+  <textarea id="sourceText" placeholder="Paste your English movie recap script here…"></textarea>
+  <label class="fieldlabel">ဘာသာပြန်ပုံစံ</label>
+  <div class="tabrow"><button class="tab active" data-mode="recap">Movie Recap</button><button class="tab" data-mode="dialogue">Character Dialogue</button></div>
+  <label class="fieldlabel" for="style">အသံသွင်းဟန်</label>
+  <select id="style"><option value="spoken">သဘာဝကျ စကားပြောဟန်</option><option value="dramatic">ဒရာမာဆန်သော ရုပ်ရှင်အကျဉ်းဟန်</option><option value="natural">ရိုးရိုးသဘာဝကျသောဟန်</option></select>
+  <div class="row" style="margin-top:15px"><button class="btn primary" id="translateBtn">✦ Gemini ဖြင့် ဘာသာပြန်မယ်</button><button class="btn ghost" id="clearBtn">ရှင်းလင်းမယ်</button></div>
+  <div class="statusline" id="translateStatus"></div>
+ </article>
+ <article class="card">
+  <div class="cardhead"><h3>မြန်မာဘာသာပြန်ရလဒ်</h3><span class="tag">MYANMAR OUTPUT</span></div>
+  <textarea id="outputText" class="result" placeholder="Gemini အဖြေ ဒီနေရာမှာ ပေါ်လာပါမယ်…"></textarea>
+  <div class="row" style="margin-top:15px"><button class="btn" id="copyBtn">စာသားကူးယူ</button><button class="btn" id="downloadBtn">TXT သိမ်းမယ်</button><button class="btn" id="saveBtn">Draft သိမ်းမယ်</button></div>
+  <p class="hint">အပိုင်းများခွဲပြီး ဘာသာပြန်လိုပါက မူရင်းစာသားကို အပိုင်းလိုက်ထည့်ပါ။ စကားပြောအပိုင်းများအတွက် Character Dialogue ကိုရွေးပါ။</p>
+ </article>
+ <article class="card full">
+  <div class="cardhead"><h3>အမြန်အသုံးပြုရန်</h3><span class="tag">QUICK GUIDE</span></div>
+  <div class="row"><span class="muted">၁။ ဇာတ်ညွှန်းထည့်ပါ</span><span class="muted">→</span><span class="muted">၂။ ဘာသာပြန်ဟန်ရွေးပါ</span><span class="muted">→</span><span class="muted">၃။ Gemini ကိုနှိပ်ပါ</span><span class="muted">→</span><span class="muted">၄။ ရလဒ်သိမ်းပါ</span></div>
+  <p class="hint">API ချိတ်ဆက်မှုမရှိသေးပါက Gemini API Key ကို server ရဲ့ .env ဖိုင်ထဲ ထည့်ပေးရပါမယ်။</p>
+ </article>
+</section>
+
+<section id="videoView" class="grid hidden">
+ <article class="card full">
+  <div class="cardhead"><h3>Video Workspace</h3><span class="tag">LOCAL PREVIEW</span></div>
+  <div class="filebox"><b>ဗီဒီယိုဖိုင် ရွေးချယ်ပါ</b><p class="muted">MP4 / MOV / WebM ဖိုင်ကို ဒီစက်ပေါ်မှာ Preview ကြည့်နိုင်ပါတယ်။</p><input type="file" id="videoFile" accept="video/*"><video id="videoPreview" controls playsinline></video></div>
+  <div class="notice" style="margin-top:14px">လက်ရှိဗားရှင်းမှာ ဗီဒီယို Preview နဲ့ Script ဘာသာပြန်ခြင်း ပါဝင်ပါတယ်။ ဗီဒီယိုထဲက အသံကို အလိုအလျောက်စာသားပြောင်းခြင်း၊ အသံထုတ်ခြင်းနဲ့ MP4 တည်းဖြတ်/Export လုပ်ခြင်းကို နောက်အဆင့်မှာ သီးခြားတပ်ဆင်ရပါမယ်။</div>
+ </article>
+</section>
+
+<section id="savedView" class="grid hidden">
+ <article class="card full"><div class="cardhead"><h3>Saved Drafts</h3><span class="tag">THIS DEVICE</span></div><div id="draftList" class="muted">သိမ်းထားသော Draft မရှိသေးပါ။</div></article>
+</section>
+<div class="footer">© 2026 Thet Paing Recap Studio · Built for Myanmar Movie Recap Creators</div>
+</main>
+</div>
+<script>
+let mode="recap";
+const $=id=>document.getElementById(id);
+document.querySelectorAll(".nav").forEach(b=>b.addEventListener("click",()=>{
+ document.querySelectorAll(".nav").forEach(x=>x.classList.toggle("active",x===b));
+ ["translate","video","saved"].forEach(v=>$(v+"View").classList.toggle("hidden",v!==b.dataset.view));
+ $("pageTitle").textContent={translate:"Recap Translator",video:"Video Workspace",saved:"Saved Drafts"}[b.dataset.view];
+ if(b.dataset.view==="saved")renderDrafts();
+}));
+document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>{
+ mode=b.dataset.mode;document.querySelectorAll("[data-mode]").forEach(x=>x.classList.toggle("active",x===b));
+}));
+async function checkApi(){
+ try{const r=await fetch("/api/status");const d=await r.json();$("apiDot").classList.toggle("ok",d.configured);$("apiStatus").textContent=d.configured?"Gemini ချိတ်ဆက်ရန် အသင့်":"Gemini API Key လိုအပ်";
+ }catch(e){$("apiStatus").textContent="Server မချိတ်ဆက်ရသေး";}}
+checkApi();
+$("translateBtn").addEventListener("click",async()=>{
+ const text=$("sourceText").value.trim();if(!text){$("translateStatus").textContent="မူရင်းစာသား အရင်ထည့်ပါ။";return}
+ const btn=$("translateBtn");btn.disabled=true;btn.textContent="Gemini ဘာသာပြန်နေသည်…";$("translateStatus").textContent="ခဏစောင့်ပေးပါ…";
+ try{
+  const r=await fetch("/api/translate",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text,mode,style:$("style").value})});
+  const d=await r.json();if(!r.ok)throw new Error(d.error||"ဘာသာပြန်မရပါ");
+  $("outputText").value=d.result;$("translateStatus").textContent="ဘာသာပြန်ပြီးပါပြီ · "+d.model;
+ }catch(e){$("translateStatus").textContent=e.message}
+ finally{btn.disabled=false;btn.textContent="✦ Gemini ဖြင့် ဘာသာပြန်မယ်"}
+});
+$("clearBtn").onclick=()=>{$("sourceText").value="";$("outputText").value="";$("translateStatus").textContent=""};
+$("copyBtn").onclick=async()=>{if(!$("outputText").value.trim())return;try{await navigator.clipboard.writeText($("outputText").value);$("translateStatus").textContent="ကူးယူပြီးပါပြီ။"}catch(e){$("outputText").select();document.execCommand("copy");$("translateStatus").textContent="ကူးယူပြီးပါပြီ။"}};
+$("downloadBtn").onclick=()=>{const t=$("outputText").value;if(!t.trim())return;const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+t],{type:"text/plain;charset=utf-8"}));a.download="thet-paing-recap-myanmar.txt";a.click();URL.revokeObjectURL(a.href)};
+$("saveBtn").onclick=()=>{const d={source:$("sourceText").value,output:$("outputText").value,mode,style:$("style").value,date:new Date().toLocaleString()};const all=JSON.parse(localStorage.getItem("tprDrafts")||"[]");all.unshift(d);localStorage.setItem("tprDrafts",JSON.stringify(all.slice(0,30)));$("translateStatus").textContent="Draft သိမ်းပြီးပါပြီ။"};
+function renderDrafts(){const all=JSON.parse(localStorage.getItem("tprDrafts")||"[]");$("draftList").innerHTML="";if(!all.length){$("draftList").textContent="သိမ်းထားသော Draft မရှိသေးပါ။";return}all.forEach((d,i)=>{const el=document.createElement("div");el.className="card";el.style.marginTop="10px";const title=document.createElement("b");title.textContent=(d.source||"Untitled").slice(0,90);const date=document.createElement("p");date.className="hint";date.textContent=d.date;const load=document.createElement("button");load.className="btn small";load.textContent="ပြန်ဖွင့်မယ်";load.onclick=()=>{$("sourceText").value=d.source;$("outputText").value=d.output;$("style").value=d.style;mode=d.mode;document.querySelector('[data-mode="recap"]').classList.toggle("active",mode==="recap");document.querySelector('[data-mode="dialogue"]').classList.toggle("active",mode==="dialogue");document.querySelector('[data-view="translate"]').click()};el.append(title,date,load);$("draftList").append(el)})}
+$("videoFile").addEventListener("change",e=>{const f=e.target.files[0];if(!f)return;const v=$("videoPreview");v.src=URL.createObjectURL(f);v.style.display="block"});
+</script>
+</body></html>
